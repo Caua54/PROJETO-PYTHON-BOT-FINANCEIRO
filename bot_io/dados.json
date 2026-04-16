@@ -1,0 +1,13 @@
+{
+    "gastos": [
+        {
+            "valor": 200.0,
+            "categoria": "alimenta\u00e7\u00e3o"
+        },
+        {
+            "valor": 150.0,
+            "categoria": "transporte"
+        }
+    ],
+    "renda": 2000.0
+}

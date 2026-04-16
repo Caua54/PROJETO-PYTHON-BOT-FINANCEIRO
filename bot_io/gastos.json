@@ -1,0 +1,18 @@
+[
+    {
+        "valor": 250,
+        "categoria": "passagens"
+    },
+    {
+        "valor": [
+            100,
+            80,
+            300
+        ],
+        "categoria": [
+            "gamepass do xbox",
+            "uber",
+            "compras para o setup do quarto"
+        ]
+    }
+]
